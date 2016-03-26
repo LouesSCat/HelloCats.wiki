@@ -19,7 +19,7 @@ Welcome to the HelloCats wiki!
 - b
 - c
 
-this is a paragraph
+ this is a paragraph
 
-Another one. 
+ Another one. 
 Not a new one
