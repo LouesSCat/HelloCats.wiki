@@ -18,3 +18,8 @@ Welcome to the HelloCats wiki!
 - a
 - b
 - c
+
+this is a paragraph
+
+another one
+not a new one
