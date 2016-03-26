@@ -21,5 +21,5 @@ Welcome to the HelloCats wiki!
 
 this is a paragraph
 
-another one
-not a new one
+Another one. 
+Not a new one
